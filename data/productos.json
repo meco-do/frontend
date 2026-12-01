@@ -1,0 +1,50 @@
+[
+  {
+    "id": "1",
+    "nombre": "Laser",
+    "precio": 15.000,
+    "img": "img/laser.jpg"
+  },
+  {
+    "id": "2",
+    "nombre": "Pescados",
+    "precio": 8.000,
+    "img": "img/pescados.jpg"
+  },
+  {
+    "id": "3",
+    "nombre": "Rascador",
+    "precio": 12.000,
+    "img": "img/rascador.jpg"
+  },
+  {
+    "id": "4",
+    "nombre": "Raton",
+    "precio": 5.000,
+    "img": "img/raton.jpg"
+  },
+  {
+    "id": "5",
+    "nombre": "Resortes",
+    "precio": 4.000,
+    "img": "img/resortes.jpg"
+  },
+  {
+    "id": "6",
+    "nombre": "Torre",
+    "precio": 13.000,
+    "img": "img/torre.jpg"
+  },
+  {
+    "id": "7",
+    "nombre": "Tubo",
+    "precio": 9.000,
+    "img": "img/tubo.jpg"
+  },
+  {
+    "id": "8",
+    "nombre": "Vara automatica",
+    "precio": 14.000,
+    "img": "img/vara_automatica.jpg"
+  }
+]
