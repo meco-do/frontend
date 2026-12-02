@@ -30,9 +30,9 @@
       <a class="header__text" href="./pages/contacto.html">Contacto</a>
     </div>
     <div>
-      <a>
+      <a href = "./pages/carrito.html">
         <img class="header__icon" src="./icons/cart-shopping-solid-full.svg"
-             title="Carrito de compras" alt="Carrito de compras">
+             title="Carrito de compras" alt="Carrito de compras"><span id="contador-carrito"></span>
       </a>
     </div>
   </nav>
@@ -57,7 +57,8 @@
 </section>
 
 
-<div class="box__productos">
+<div id="contenedor-tarjetas" class="box__productos">
+
 <article class="producto__card">
     <h3>Laser</h3>
     <img class="producto__img" src="./img/laser.jpg" alt="Laser"> 
@@ -131,5 +132,6 @@
     <nav><a class = "footer__text"> Copyright 2026 </a></nav>
 </footer>
 
+    <script src="./js/index.js" type="module"></script>
     </body>
 </html>
