@@ -35,6 +35,6 @@ export const eliminarProducto = (indice) => {
 // Eliminar todos los items del carrito 
 export const vaciarCarrito = () => {
     vaciarCarritoStorage();
-    actualizarContador([]]);
+    actualizarContador([]);
     mostrarMensaje("Vaciaste tu carrito");
 };
