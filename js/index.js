@@ -1,5 +1,10 @@
 /* Voy a linkear este js con index.html */
 
+import { obtenerCarrito } from "./storage.js";
+import { actualizarContador } from "./ui.js";
+import { agregarAlCarrito } from "./funcionesCarrito.js";
+
+
 // Esta funcion crea las tarjetas de productos en el index
 const renderizarProductos = () => {
     const contenedor = document.getElementById("contenedor-tarjetas")
@@ -14,8 +19,8 @@ const renderizarProductos = () => {
             const tarjeta = document.createElement("article");
             tarjeta.classList.add("producto__card")
 
-            const img = document.createElement("img")
-            img.src = `./$(producto.img)`;
+            const img = document.createElement("img");
+            img.src = `./${producto.img}`;
             img.alt = producto.nombre;
             img.classList.add("producto__img");
 
@@ -23,11 +28,11 @@ const renderizarProductos = () => {
             titulo.textContent = producto.nombre;
 
             const precio = document.createElement("h4");
-            precio.textContent = `$$(producto.precio)`;
+            precio.textContent = `$${producto.precio}`;
 
             const boton = document.createElement("button");
             boton.classList.add("producto__btn");
-            precio.textContent = "Agregar a carrito";
+            boton.textContent = "Agregar a carrito";
             boton.addEventListener("click",() => {
                 agregarAlCarrito(producto);
             });

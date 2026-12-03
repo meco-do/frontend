@@ -1,1 +1,0 @@
-/* Voy a linkear este js con carrito.html */
