@@ -102,6 +102,12 @@ header {
   display: block; 
 }
 
+.nav__carrito {
+  position:relative;
+  text-align:center; 
+  float:left
+}
+
 /* ----------------------- */
 /* -- Formato de Footer -- */
 /* ----------------------- */
@@ -210,6 +216,7 @@ footer {
   margin-top: 2rem;
   text-align: center;
 }
+
 
 
 /* ------------------------------------- */

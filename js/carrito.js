@@ -55,7 +55,7 @@ const renderizarCarrito = () => {
   });
 
   const btnVaciar = document.createElement("button");
-  btnVaciar.classList.add("btn", "producto__btn");
+  btnVaciar.classList.add("producto__btn");
   btnVaciar.textContent = "Vaciar carrito";
 
   btnVaciar.addEventListener("click", () => {
